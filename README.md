@@ -1,3 +1,7 @@
+## Note on this fork
+
+This fork contains my solution to [QuEST issue #595: SWAP fusion](https://github.com/QuEST-Kit/QuEST/issues/595).
+
 <!-- 
   QuEST README page and doxygen-doc mainpage.
 
